@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://archealthsys.com/sitemap.xml
