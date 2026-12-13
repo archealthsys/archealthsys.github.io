@@ -53,6 +53,8 @@ section.products{padding:0 0 120px}
 .prod{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:44px 44px 40px;box-shadow:0 1px 2px rgba(8,47,99,.04),0 16px 40px -24px rgba(8,47,99,.18);overflow:hidden}
 .prod::before{content:"";position:absolute;left:44px;top:0;width:36px;height:3px;border-radius:0 0 3px 3px;background:var(--teal)}
 .prod-head{display:flex;align-items:center;gap:16px;height:52px}
+.logo-tile .mark{display:block;height:22px;width:auto}
+.logo-tile .mark-ra{height:22.4px}
 .logo-tile{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line);flex:none}
 .prod h3{font-size:28px;letter-spacing:-0.025em}
 .prod h3 .reg{font-weight:400}
@@ -146,7 +148,7 @@ footer a{color:var(--navy);font-weight:500}
       <div class="grid">
         <article class="prod" id="remitarc">
           <div class="prod-head">
-            <div class="logo-tile"><svg width="32" height="27" viewBox="0 0 48 40" fill="none" aria-hidden="true"><path d="M8.5 5v30" stroke="#082F63" stroke-width="5.5"/><path d="M6 7.75h11.5a6.75 6.75 0 0 1 0 13.5H13" stroke="#082F63" stroke-width="5.5"/><path d="M14.8 22L21.2 33.6" stroke="#082F63" stroke-width="5.5"/><path d="M25 35L34.5 5L44 35H38.6L34.5 20.5L30.4 35Z" fill="#00B5B8"/></svg></div>
+            <div class="logo-tile"><img class="mark mark-ra" src="assets/remitarc-logo.png" alt="RemitArc" width="255" height="134"></div>
             <div><h3>Remit<span class="reg">Arc</span></h3><span class="kind">Claims &amp; payment reconciliation</span></div>
           </div>
           <p>Matches clinic invoices against scheme and TPA payouts, so finance teams see what was paid, short-paid, or still pending.</p>
@@ -158,7 +160,7 @@ footer a{color:var(--navy);font-weight:500}
         </article>
         <article class="prod" id="formarc">
           <div class="prod-head">
-            <div class="logo-tile"><svg width="32" height="27" viewBox="0 0 48 40" fill="none" aria-hidden="true"><path d="M8.5 5v30" stroke="#082F63" stroke-width="5.5"/><path d="M6 7.75h17" stroke="#082F63" stroke-width="5.5"/><path d="M8.5 20h13" stroke="#082F63" stroke-width="5.5"/><path d="M25 35L34.5 5L44 35H38.6L34.5 20.5L30.4 35Z" fill="#00B5B8"/></svg></div>
+            <div class="logo-tile"><svg class="mark" viewBox="0 0 588 321" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="0" y="0" width="269" height="67" fill="#082F63"/><polygon points="0,124 251,124 208.5,189 69,189 69,321 0,321" fill="#082F63"/><polygon points="378,0 588,321 496,321 378,140 260,321 168,321" fill="#00B5B8"/></svg></div>
             <div><h3><a href="/hpb-form-overseas-childhood-immunisation/">Form<span class="reg">Arc</span></a></h3><span class="kind">Online CDA form filling</span></div>
           </div>
           <p>Online verification of overseas childhood immunisation records and doctor-signed CDA registry forms for foreign-born children under 18 in Singapore.</p>
