@@ -264,6 +264,18 @@ footer a{color:var(--navy);font-weight:500}
   .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(8,47,99,.2)}
   .sticky .btn{width:100%;height:auto;min-height:48px;padding:10px 18px;line-height:1.3;text-align:center}
 }
+.guides{padding:0 0 72px}
+.guides h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:10px}
+.guides .sub{font-size:16.5px;margin-bottom:26px}
+.guides-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.guides-grid a{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 26px 24px;color:var(--body);transition:border-color .15s}
+.guides-grid a:hover{border-color:#CBD5E1}
+.guides-grid a::before{content:"";position:absolute;left:26px;top:0;width:32px;height:3px;border-radius:0 0 3px 3px;background:var(--teal)}
+.guides-grid strong{display:block;color:var(--navy);font-weight:600;font-size:16.5px;line-height:1.35;letter-spacing:-0.01em;margin-bottom:8px}
+.guides-grid span{display:block;font-size:14.5px}
+.guides-grid em{display:inline-block;margin-top:14px;font-style:normal;font-size:14.5px;font-weight:600;color:var(--teal-text)}
+@media (max-width:860px){.guides-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.guides{padding-bottom:56px}}
 </style>
 </head>
 <body>
@@ -388,6 +400,18 @@ footer a{color:var(--navy);font-weight:500}
       <a class="btn" href="https://portal.archealthsys.com/" target="_blank" rel="noopener noreferrer">Get your child's immunisation form endorsed now!</a>
     </section>
   </div>
+  <section class="guides" id="helpful-guides" aria-labelledby="helpful-guides-title">
+    <div class="wrap">
+      <h2 id="helpful-guides-title">Helpful Guides</h2>
+      <p class="sub">Short guides for parents preparing their child's overseas immunisation records.</p>
+      <div class="guides-grid">
+        <a href="/singapore-dp-student-pass-immunisation-requirements/"><strong>DP &amp; Student's Pass immunisation requirements</strong><span>Who needs diphtheria and measles vaccination verified, which documents to prepare, and how CDA verification works.</span><em>Read the guide &rarr;</em></a>
+        <a href="/overseas-vaccination-records-interval-rules-singapore/"><strong>Why some overseas doses are excluded</strong><span>Minimum age and interval rules for diphtheria and measles, non-English records, and missing mandatory doses.</span><em>Read the guide &rarr;</em></a>
+        <a href="/about-formarc/"><strong>About FormArc</strong><span>Who runs FormArc, doctor review by Dr Chong Jia An, and how your completed form is delivered.</span><em>Read more &rarr;</em></a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <div class="sticky"><a class="btn btn-primary" href="https://portal.archealthsys.com/" target="_blank" rel="noopener noreferrer">Get your child's immunisation form endorsed now!</a></div>
